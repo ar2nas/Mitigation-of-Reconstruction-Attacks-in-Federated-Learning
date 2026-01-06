@@ -1,0 +1,12 @@
+torch==2.5.1+cu124
+torchvision==0.20.1+cu124
+pillow==10.4.0
+matplotlib==3.9.2
+numpy==1.26.4
+opacus==1.5.2
+pandas==2.2.2
+tqdm==4.67.0
+scikit-learn==1.5.2
+seaborn==0.13.2
+
+
